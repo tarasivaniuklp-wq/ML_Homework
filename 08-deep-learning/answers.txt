@@ -1,0 +1,9 @@
+
+ML ZOOMCAMP 2026 — HOMEWORK 8
+
+Q1: nn.BCEWithLogitsLoss()
+Q2: 20073473
+Q3: 0.81
+Q4: 0.135
+Q5: 0.611
+Q6: 0.72
